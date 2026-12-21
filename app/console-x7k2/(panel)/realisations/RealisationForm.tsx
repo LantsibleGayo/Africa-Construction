@@ -64,7 +64,7 @@ export default function RealisationForm({ initial, id }: { initial?: any; id?: s
     if (res.ok) {
       dirty.current = false;
       setMsg({ ok: true, text: "Réalisation enregistrée." });
-      router.push("/admin/realisations");
+      router.push("/console-x7k2/realisations");
       router.refresh();
     } else if (res.errors) {
       const o: Record<string, string> = {};
@@ -97,7 +97,7 @@ export default function RealisationForm({ initial, id }: { initial?: any; id?: s
     <form className="admin-form" onSubmit={submit} noValidate>
       {msg && (
         <p className={msg.ok ? "a-success" : "a-error"} role="status" aria-live="polite">
-          {msg.text} {isAuthError && <Link href="/admin/login" className="a-link">Se reconnecter</Link>}
+          {msg.text} {isAuthError && <Link href="/console-x7k2/login" className="a-link">Se reconnecter</Link>}
         </p>
       )}
 
@@ -140,7 +140,7 @@ export default function RealisationForm({ initial, id }: { initial?: any; id?: s
         <button className="a-btn primary" type="submit" disabled={saving}>
           {saving ? "Enregistrement…" : "Enregistrer"}
         </button>
-        <Link className="a-btn" href="/admin/realisations" prefetch>Annuler</Link>
+        <Link className="a-btn" href="/console-x7k2/realisations" prefetch>Annuler</Link>
       </div>
     </form>
   );

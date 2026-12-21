@@ -23,7 +23,7 @@ export default async function RealisationsPage() {
     <div className="admin-page">
       <div className="a-head">
         <h1>Réalisations</h1>
-        <Link className="a-btn primary" href="/admin/realisations/nouvelle">+ Ajouter</Link>
+        <Link className="a-btn primary" href="/console-x7k2/realisations/nouvelle">+ Ajouter</Link>
       </div>
       <RealisationsTable rows={rows} />
       <p className="a-hint">

@@ -29,7 +29,7 @@ export default function AdminTopLoader() {
       if (a.hasAttribute("download")) return;
       const url = new URL(a.href, window.location.href);
       if (url.origin !== window.location.origin) return;
-      if (!url.pathname.startsWith("/admin")) return;
+      if (!url.pathname.startsWith("/console-x7k2")) return;
       const same = url.pathname === window.location.pathname && url.search === window.location.search;
       if (same) return;
       if (timer.current) clearTimeout(timer.current);

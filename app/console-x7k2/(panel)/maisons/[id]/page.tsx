@@ -20,7 +20,7 @@ export default async function MaisonEditPage({
   }
   return (
     <div className="admin-page">
-      <Link href="/admin/maisons" className="a-back">← Retour aux maisons</Link>
+      <Link href="/console-x7k2/maisons" className="a-back">← Retour aux maisons</Link>
       <h1>{initial ? `Modifier - ${initial.nom}` : "Nouvelle maison"}</h1>
       <MaisonForm initial={initial ?? undefined} id={initial?.id} />
     </div>

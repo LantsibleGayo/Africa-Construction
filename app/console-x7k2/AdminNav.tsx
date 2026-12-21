@@ -5,10 +5,10 @@ import { useLinkStatus } from "next/link";
 import { usePathname } from "next/navigation";
 
 const LINKS = [
-  { href: "/admin", label: "Tableau de bord" },
-  { href: "/admin/maisons", label: "Maisons" },
-  { href: "/admin/realisations", label: "Réalisations" },
-  { href: "/admin/parametres", label: "Paramètres" },
+  { href: "/console-x7k2", label: "Tableau de bord" },
+  { href: "/console-x7k2/maisons", label: "Maisons" },
+  { href: "/console-x7k2/realisations", label: "Réalisations" },
+  { href: "/console-x7k2/parametres", label: "Paramètres" },
 ];
 
 function NavLink({
@@ -40,7 +40,7 @@ export default function AdminNav() {
     <nav className="admin-nav" aria-label="Administration">
       {LINKS.map((l) => {
         const active =
-          path === l.href || (l.href !== "/admin" && path.startsWith(l.href));
+          path === l.href || (l.href !== "/console-x7k2" && path.startsWith(l.href));
         return <NavLink key={l.href} href={l.href} label={l.label} active={active} />;
       })}
     </nav>

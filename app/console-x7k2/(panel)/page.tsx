@@ -14,10 +14,10 @@ async function DashboardCards() {
   ]);
 
   const cards = [
-    { label: "Maisons disponibles", value: dispo.count ?? 0, href: "/admin/maisons?statut=disponible" },
-    { label: "Maisons sur plan / réservées", value: surPlan.count ?? 0, href: "/admin/maisons" },
-    { label: "Maisons vendues", value: vendues.count ?? 0, href: "/admin/maisons?statut=vendue" },
-    { label: "Réalisations", value: reals.count ?? 0, href: "/admin/realisations" },
+    { label: "Maisons disponibles", value: dispo.count ?? 0, href: "/console-x7k2/maisons?statut=disponible" },
+    { label: "Maisons sur plan / réservées", value: surPlan.count ?? 0, href: "/console-x7k2/maisons" },
+    { label: "Maisons vendues", value: vendues.count ?? 0, href: "/console-x7k2/maisons?statut=vendue" },
+    { label: "Réalisations", value: reals.count ?? 0, href: "/console-x7k2/realisations" },
   ];
 
   return (
@@ -53,8 +53,8 @@ export default function AdminDashboard() {
         <DashboardCards />
       </Suspense>
       <div className="a-actions">
-        <Link className="a-btn primary" href="/admin/maisons/nouvelle" prefetch>+ Ajouter une maison</Link>
-        <Link className="a-btn" href="/admin/realisations/nouvelle" prefetch>+ Ajouter une réalisation</Link>
+        <Link className="a-btn primary" href="/console-x7k2/maisons/nouvelle" prefetch>+ Ajouter une maison</Link>
+        <Link className="a-btn" href="/console-x7k2/realisations/nouvelle" prefetch>+ Ajouter une réalisation</Link>
       </div>
     </div>
   );

@@ -97,7 +97,7 @@ export default function MaisonForm({ initial, id }: { initial?: any; id?: string
     if (res.ok) {
       dirty.current = false;
       setMsg({ ok: true, text: "Maison enregistrée." });
-      router.push("/admin/maisons");
+      router.push("/console-x7k2/maisons");
       router.refresh();
     } else if (res.errors) {
       const o: Record<string, string> = {};
@@ -131,7 +131,7 @@ export default function MaisonForm({ initial, id }: { initial?: any; id?: string
     <form className="admin-form" onSubmit={submit} noValidate>
       {msg && (
         <p className={msg.ok ? "a-success" : "a-error"} role="status" aria-live="polite">
-          {msg.text} {isAuthError && <Link href="/admin/login" className="a-link">Se reconnecter</Link>}
+          {msg.text} {isAuthError && <Link href="/console-x7k2/login" className="a-link">Se reconnecter</Link>}
         </p>
       )}
 
@@ -206,7 +206,7 @@ export default function MaisonForm({ initial, id }: { initial?: any; id?: string
         <button className="a-btn primary" type="submit" disabled={saving}>
           {saving ? "Enregistrement…" : "Enregistrer"}
         </button>
-        <Link className="a-btn" href="/admin/maisons" prefetch>Annuler</Link>
+        <Link className="a-btn" href="/console-x7k2/maisons" prefetch>Annuler</Link>
       </div>
     </form>
   );

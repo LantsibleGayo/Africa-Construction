@@ -25,7 +25,7 @@ export default function ParametresForm({ initial }: { initial: Record<string, st
     <form className="admin-form" onSubmit={submit}>
       {msg && (
         <p className={msg.ok ? "a-success" : "a-error"} role="status">
-          {msg.text} {isAuthError && <Link href="/admin/login" className="a-link">Se reconnecter</Link>}
+          {msg.text} {isAuthError && <Link href="/console-x7k2/login" className="a-link">Se reconnecter</Link>}
         </p>
       )}
       <label className="a-check">

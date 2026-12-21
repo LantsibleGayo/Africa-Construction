@@ -31,14 +31,14 @@ export default async function MaisonsPage({
     if (q) s.set("q", q);
     if (p > 1) s.set("page", String(p));
     const qs = s.toString();
-    return `/admin/maisons${qs ? `?${qs}` : ""}`;
+    return `/console-x7k2/maisons${qs ? `?${qs}` : ""}`;
   };
 
   return (
     <div className="admin-page">
       <div className="a-head">
         <h1>Maisons à vendre</h1>
-        <Link className="a-btn primary" href="/admin/maisons/nouvelle">+ Ajouter</Link>
+        <Link className="a-btn primary" href="/console-x7k2/maisons/nouvelle">+ Ajouter</Link>
       </div>
       <form className="a-filters" method="get">
         <input name="q" placeholder="Rechercher…" defaultValue={q} />

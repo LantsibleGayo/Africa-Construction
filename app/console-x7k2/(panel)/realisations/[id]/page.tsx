@@ -19,7 +19,7 @@ export default async function RealisationEditPage({
   }
   return (
     <div className="admin-page">
-      <Link href="/admin/realisations" className="a-back">← Retour aux réalisations</Link>
+      <Link href="/console-x7k2/realisations" className="a-back">← Retour aux réalisations</Link>
       <h1>{initial ? `Modifier - ${initial.nom}` : "Nouvelle réalisation"}</h1>
       <RealisationForm initial={initial ?? undefined} id={initial?.id} />
     </div>

@@ -25,13 +25,13 @@ export default async function AdminLayout({ children }: { children: React.ReactN
     );
   }
   const user = await getAdminUser();
-  if (!user) redirect("/admin/login");
+  if (!user) redirect("/console-x7k2/login");
 
   return (
     <div className="admin-shell">
       <AdminTopLoader />
       <aside className="admin-side">
-        <Link href="/admin" className="admin-brand" prefetch aria-label="Africa Construction - administration">
+        <Link href="/console-x7k2" className="admin-brand" prefetch aria-label="Africa Construction - administration">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/images/logo.svg" alt="Africa Construction" className="admin-logo" width={150} height={48} />
         </Link>
@@ -42,9 +42,9 @@ export default async function AdminLayout({ children }: { children: React.ReactN
       </aside>
       <main className="admin-main">{children}</main>
       <nav className="admin-bottom" aria-label="Navigation admin mobile">
-        <Link href="/admin" prefetch>Tableau</Link>
-        <Link href="/admin/maisons" prefetch>Maisons</Link>
-        <Link href="/admin/realisations" prefetch>Réalisations</Link>
+        <Link href="/console-x7k2" prefetch>Tableau</Link>
+        <Link href="/console-x7k2/maisons" prefetch>Maisons</Link>
+        <Link href="/console-x7k2/realisations" prefetch>Réalisations</Link>
         <form action={adminLogout}>
           <button type="submit">Quitter</button>
         </form>

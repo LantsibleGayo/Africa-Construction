@@ -100,7 +100,7 @@ export default function MaisonsTable({ rows }: { rows: any[] }) {
                 </td>
                 <td>{m.date_vente || "-"}</td>
                 <td className="a-row-actions">
-                  <Link className="a-btn small" href={`/admin/maisons/${m.id}`} prefetch>
+                  <Link className="a-btn small" href={`/console-x7k2/maisons/${m.id}`} prefetch>
                     Modifier
                   </Link>
                   <button

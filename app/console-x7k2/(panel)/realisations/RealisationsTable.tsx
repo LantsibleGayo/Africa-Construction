@@ -55,12 +55,12 @@ export default function RealisationsTable({ rows }: { rows: any[] }) {
                 <td>{r.annee || "-"}</td>
                 <td className="a-row-actions">
                   {r.source === "maison" ? (
-                    <Link className="a-btn small" href={`/admin/maisons/${r.id}`} prefetch>
+                    <Link className="a-btn small" href={`/console-x7k2/maisons/${r.id}`} prefetch>
                       Modifier la maison
                     </Link>
                   ) : (
                     <>
-                      <Link className="a-btn small" href={`/admin/realisations/${r.id}`} prefetch>
+                      <Link className="a-btn small" href={`/console-x7k2/realisations/${r.id}`} prefetch>
                         Modifier
                       </Link>
                       <button

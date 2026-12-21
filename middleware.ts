@@ -26,24 +26,24 @@ export async function middleware(req: NextRequest) {
     user = null;
   }
 
-  const isAdminArea = req.nextUrl.pathname.startsWith("/admin");
-  const isLogin = req.nextUrl.pathname === "/admin/login";
+  const isAdminArea = req.nextUrl.pathname.startsWith("/console-x7k2");
+  const isLogin = req.nextUrl.pathname === "/console-x7k2/login";
 
   const isAdmin = !!user?.email && user.email.toLowerCase() === process.env.ADMIN_EMAIL?.toLowerCase();
 
   if (isAdminArea && !isLogin && !isAdmin) {
     const login = req.nextUrl.clone();
-    login.pathname = "/admin/login";
+    login.pathname = "/console-x7k2/login";
     login.search = "";
     return NextResponse.redirect(login);
   }
   if (isLogin && isAdmin) {
     const dash = req.nextUrl.clone();
-    dash.pathname = "/admin";
+    dash.pathname = "/console-x7k2";
     return NextResponse.redirect(dash);
   }
   if (isAdminArea) res.headers.set("X-Robots-Tag", "noindex, nofollow");
   return res;
 }
 
-export const config = { matcher: ["/admin/:path*"] };
+export const config = { matcher: ["/console-x7k2/:path*"] };

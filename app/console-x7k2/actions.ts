@@ -90,13 +90,13 @@ export async function adminLogin(email: string, password: string) {
     console.error("[admin login] exception", e);
     return { ok: false, error: "Erreur de connexion. Vérifiez la connexion internet / Supabase." };
   }
-  redirect("/admin");
+  redirect("/console-x7k2");
 }
 
 export async function adminLogout() {
   const sb = await (await import("../../lib/supabase/session")).createSessionClient();
   await sb.auth.signOut();
-  redirect("/admin/login");
+  redirect("/console-x7k2/login");
 }
 
 // ---------- Maisons ----------
