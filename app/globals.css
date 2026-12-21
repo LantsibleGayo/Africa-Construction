@@ -44,8 +44,8 @@ h1,h2,.brand{font-family:"Anton",system-ui,sans-serif;letter-spacing:.02em;font-
 }
 
 /* ---------- Sections ---------- */
-.hero{min-height:calc(100svh - 80px);box-sizing:border-box;overflow-x:clip;
-  display:flex;flex-direction:column;justify-content:center;padding-top:80px;padding-bottom:0;
+.hero{box-sizing:border-box;overflow-x:clip;
+  display:flex;flex-direction:column;justify-content:flex-start;padding-top:80px;padding-bottom:0;
   background:linear-gradient(to bottom,transparent calc(100% - 120px),#0a1a33),
     radial-gradient(ellipse at 50% 35%,#14305e 0%,#0a1a33 65%)}
 .hero-grid{display:grid;gap:40px;align-items:center;max-width:1920px;margin:0 auto;
@@ -62,12 +62,14 @@ h1,h2,.brand{font-family:"Anton",system-ui,sans-serif;letter-spacing:.02em;font-
   .boss figcaption{text-align:center}
 }
 @media (max-width:1023px){
-  .boss img{width:80vw;max-width:380px;margin:0 auto}
+  .boss img{width:84vw;max-width:340px;margin:0 auto}
+  .boss-name{margin-top:10px}
 }
 @media (max-width:1023px){
-  .hero{padding-top:105px;padding-bottom:56px}
+  .hero{padding-top:105px;padding-bottom:48px}
+  .hero-grid{gap:24px}
   .hero h1{font-size:clamp(1.75rem,8.2vw,2.6rem);line-height:1.08;margin-bottom:16px;text-wrap:balance}
-  .hero .sub{font-size:16px;line-height:1.6;max-width:34ch;margin-bottom:24px}
+  .hero .sub{font-size:16px;line-height:1.6;max-width:34ch;margin:0 auto 24px;text-align:center}
   .hero .cta{flex-direction:column;align-items:center;gap:12px}
   .hero .cta .magnetic{width:100%;max-width:320px}
   .hero .cta .btn{box-sizing:border-box;width:100%;max-width:320px;height:52px;display:inline-flex;align-items:center;justify-content:center;font-size:16px}
@@ -75,6 +77,12 @@ h1,h2,.brand{font-family:"Anton",system-ui,sans-serif;letter-spacing:.02em;font-
 }
 @media (max-width:760px){
   .hero{padding-top:109px}
+}
+@media (min-width:1024px) and (orientation:landscape){
+  .hero{justify-content:center}
+}
+@media (min-width:1024px){
+  .hero{min-height:calc(100svh - 80px)}
 }
 .boss-frame{position:relative;display:block;overflow:visible}
 .boss-name{display:flex;align-items:stretch;justify-content:center;gap:12px;
