@@ -56,7 +56,12 @@ h1,h2,.brand{font-family:"Anton",system-ui,sans-serif;letter-spacing:.02em;font-
   -webkit-mask-image:linear-gradient(to bottom,black 80%,transparent);
   mask-image:linear-gradient(to bottom,black 80%,transparent)}
 @media (max-width:1023px){
-  .boss{align-items:center}
+  .boss{display:flex;flex-direction:column;align-items:center}
+  .boss-in{display:flex;flex-direction:column;align-items:center;width:100%}
+  .boss-frame{display:flex;flex-direction:column;align-items:center;width:100%}
+  .boss figcaption{text-align:center}
+}
+@media (max-width:1023px){
   .boss img{width:80vw;max-width:360px;margin:0 auto}
 }
 @media (max-width:1023px){
