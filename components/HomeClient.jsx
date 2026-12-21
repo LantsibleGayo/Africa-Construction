@@ -275,7 +275,7 @@ export default function HomeClient({ houseItems, projectItems }) {
             </div>
             <motion.figure
               className="boss"
-              style={rm ? {} : { x: bossX, opacity: bossO }}
+              style={rm ? {} : { x: isMobile ? 0 : bossX, opacity: bossO }}
             >
               <motion.div
                 className="boss-in"

@@ -62,7 +62,7 @@ h1,h2,.brand{font-family:"Anton",system-ui,sans-serif;letter-spacing:.02em;font-
   .boss figcaption{text-align:center}
 }
 @media (max-width:1023px){
-  .boss img{width:80vw;max-width:360px;margin:0 auto}
+  .boss img{width:80vw;max-width:380px;margin:0 auto}
 }
 @media (max-width:1023px){
   .hero{padding-top:105px;padding-bottom:56px}
