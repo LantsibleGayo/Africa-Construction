@@ -21,7 +21,6 @@ export default function LoginPage() {
 
         <div className="admin-login-card">
           <div className="admin-login-cardhead">
-            <p className="admin-login-eyebrow">Accès sécurisé</p>
             <h1>Connexion</h1>
             <p className="admin-login-sub">
               Connectez-vous pour gérer les maisons, réalisations et contenus du site.
