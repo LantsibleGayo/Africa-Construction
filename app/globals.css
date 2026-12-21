@@ -84,6 +84,9 @@ h1,h2,.brand{font-family:"Anton",system-ui,sans-serif;letter-spacing:.02em;font-
 @media (min-width:1024px){
   .hero{min-height:calc(100svh - 80px)}
 }
+@media (orientation:portrait){
+  .hero .sub{margin-left:auto;margin-right:auto;text-align:center}
+}
 .boss-frame{position:relative;display:block;overflow:visible}
 .boss-name{display:flex;align-items:stretch;justify-content:center;gap:12px;
   margin-top:16px}
